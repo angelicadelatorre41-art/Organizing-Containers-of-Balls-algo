@@ -1,1 +1,1 @@
-# Organizing-Containers-of-Balls-algo
+# Organizing-Containers-of-Balls-algo The function calculates the total number of balls in each container and the total number of each ball type across all containers. If the sorted totals match, it is possible to organize them so each container holds only one type; otherwise, it’s impossible.
